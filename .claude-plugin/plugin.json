@@ -1,0 +1,14 @@
+{
+  "name": "upasspdf",
+  "version": "1.0.0",
+  "description": "Remove PDF open passwords in place for bank e-statements, plus qpdf-backed PDF operations.",
+  "author": {
+    "name": "Shuk Liu",
+    "email": "shuk.liu@gmail.com",
+    "url": "https://github.com/bizshuk"
+  },
+  "homepage": "https://github.com/bizshuk/upasspdf",
+  "repository": "https://github.com/bizshuk/upasspdf",
+  "license": "MIT",
+  "keywords": ["pdf","qpdf","decrypt","bank-statement"]
+}
