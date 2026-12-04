@@ -34,5 +34,17 @@ func init() {
 	cobra.OnInitialize(func() {
 		config.Default(config.WithAppName(APP_NAME), config.WithDefaultValue(string(example.Settings)))
 	})
-	RootCmd.AddCommand(gosdkcmd.ConfigCmd, RunCmd, DecryptCmd)
+	RootCmd.AddCommand(
+		gosdkcmd.ConfigCmd,
+		RunCmd,
+		DecryptCmd,
+		EncryptCmd,
+		CompressCmd,
+		LinearizeCmd,
+		RotateCmd,
+		MergeCmd,
+		SplitCmd,
+		CheckCmd,
+		InfoCmd,
+	)
 }

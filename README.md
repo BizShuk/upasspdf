@@ -37,6 +37,21 @@ upasspdf decrypt --dir ~/Downloads/bank-estatements/中國信託_CTBC --password
 upasspdf decrypt -d ./statements -p <密碼> -f "*_Estatement_*.pdf" --dry-run
 ```
 
+### 其他 PDF 操作 (qpdf)
+
+原地修改類 (`encrypt` / `compress` / `linearize` / `rotate`) 預設就地覆寫並保留原本的修改時間與權限; 產生類 (`merge` / `split`) 則輸出至指定路徑:
+
+```bash
+upasspdf encrypt a.pdf -p <密碼> [--owner-password <管理密碼>] [--bits 256]
+upasspdf compress a.pdf b.pdf
+upasspdf linearize a.pdf
+upasspdf rotate a.pdf --spec +90                 # 例: +90, -90, 180:1-3
+upasspdf merge a.pdf b.pdf -o merged.pdf
+upasspdf split merged.pdf -o "part-%d.pdf" -n 1  # 每檔 1 頁
+upasspdf check a.pdf
+upasspdf info a.pdf [--json]
+```
+
 ## 安裝與設定 (Setup)
 
 ```bash
