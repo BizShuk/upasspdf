@@ -62,4 +62,4 @@ upasspdf run --dry-run              # 先看每個 entity 待解密的檔案
 upasspdf run                        # 實際解密
 ```
 
-排程由 `~/projects/default/ecosystem.config.js` 的 `Unlock Bank Statement PDF - Daily` 任務執行 (`optional: true`, 預設 paused).
+排程由 `~/projects/default/ecosystem.config.js` 的 `UnlockPDF Bank Statement - Daily` 任務執行 (`optional: true`, 預設 paused).

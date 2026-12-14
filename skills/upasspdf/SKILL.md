@@ -65,7 +65,7 @@ upasspdf info a.pdf [--json]
 
 ## Scheduling
 
-The daily job is `Unlock Bank Statement PDF - Daily` in
+The daily job is `UnlockPDF Bank Statement - Daily` in
 `~/projects/default/ecosystem.config.js` (pm2, `optional: true`, paused by default).
 Inspect runs with the `pm2` skill.
 
